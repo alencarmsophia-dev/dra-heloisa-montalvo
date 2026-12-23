@@ -13,8 +13,8 @@
     <meta name="robots" content="noindex, nofollow">
 
     <!-- Favicon em SVG + Apple Touch Icon 180x180 real (Bug 3 corrigido) -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231E1218'/%3E%3Cpath d='M15 20v22M27 20v22M15 31h12M33 42V20l8 12 8-12v22' fill='none' stroke='%23D7B67C' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M16 46c9 7 23 7 32 0' fill='none' stroke='%23E8B9B4' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" href="favicon-heloisa-emblema.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-heloisa.png">
 
     <!-- Open Graph / WhatsApp / Instagram (URL absoluta e imagem 1200x630 — Bugs 3 e 4 corrigidos) -->
     <meta property="og:type" content="website">
@@ -116,11 +116,7 @@
 
     <!-- EXTRA-1 — Preloader do Monograma HM (<= 550ms, apenas 1ª visita da sessão) -->
     <div class="preloader" id="preloader" aria-hidden="true">
-        <svg class="preloader-svg" viewBox="0 0 96 96" fill="none">
-            <circle cx="48" cy="48" r="44" stroke="rgba(215, 182, 124, 0.25)" stroke-width="1"/>
-            <path pathLength="1" d="M23 30 V60 M39 30 V60 M23 45 H39 M47 60 V30 L60 48 L73 30 V60" stroke="#D7B67C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-            <path class="preloader-arc" pathLength="1" d="M24 68 C 38 79, 58 79, 72 68" stroke="#E8B9B4" stroke-width="2.2" stroke-linecap="round"/>
-        </svg>
+        <img class="preloader-svg" src="logo-heloisa-emblema.png" alt="" width="84" height="84" style="width:84px;height:84px;border-radius:50%;object-fit:cover;border:1.5px solid rgba(215,182,124,0.55);box-shadow:0 8px 28px rgba(0,0,0,0.45);" />
     </div>
 
     <!-- EXTRA-2 — Cursor Lente Personalizado (Desktop, oculto até o primeiro mousemove — Bug 10 corrigido) -->
@@ -134,12 +130,7 @@
     <header class="site-header intro-pending" id="site-header">
         <div class="container header-inner">
             <a href="#inicio" class="brand" aria-label="Dra. Heloísa Montalvo — Voltar ao início">
-                <div class="brand-monogram" aria-hidden="true">
-                    <svg width="24" height="24" viewBox="0 0 48 48" fill="none">
-                        <path d="M10 15V31M20 15V31M10 23H20M24 31V15L31 25L38 15V31" stroke="#D7B67C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        <path d="M12 35C19 41 29 41 36 35" stroke="#E8B9B4" stroke-width="1.8" stroke-linecap="round"/>
-                    </svg>
-                </div>
+                <div class="brand-monogram" aria-hidden="true" style="padding:0;overflow:hidden;border-radius:50%;border:1px solid rgba(215,182,124,0.5);"><img src="logo-heloisa-emblema.png" alt="Emblema Dra. Heloísa Montalvo" width="42" height="42" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:50%;" /></div>
                 <div class="brand-text">
                     <span class="brand-name" data-config="professionalName">Dra. Heloísa Montalvo</span>
                     <span class="brand-role" data-config="profession">Cirurgiã-Dentista</span>
@@ -1033,11 +1024,7 @@
         <div class="container">
             <div class="footer-top">
                 <div>
-                    <svg class="footer-monogram-svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-                        <circle cx="32" cy="32" r="30" stroke="rgba(215, 182, 124, 0.28)" stroke-width="1"/>
-                        <path pathLength="1" d="M16 20H34M25 20V41M34 20L41 31L48 20M41 31V41" stroke="#D7B67C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        <path pathLength="1" d="M16 46C25 53 39 53 48 46" stroke="#E8B9B4" stroke-width="1.8" stroke-linecap="round"/>
-                    </svg>
+                    <img class="footer-monogram-svg" src="logo-heloisa-emblema.png" alt="Emblema Dra. Heloísa Montalvo" width="56" height="56" style="width:56px;height:56px;border-radius:50%;object-fit:cover;border:1px solid rgba(215,182,124,0.5);margin-bottom:14px;display:block;" />
                     <p style="color: var(--pearl); font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: 6px;" id="footer-identity-line">
                         Dra. Heloísa Montalvo · Cirurgiã-Dentista
                     </p>
