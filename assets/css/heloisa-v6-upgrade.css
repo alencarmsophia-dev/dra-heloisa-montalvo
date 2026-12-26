@@ -1,0 +1,197 @@
+/* ==========================================================================
+   DRA. HELOISA MONTALVO V6 — AURORA PLUM/CHAMPAGNE + POLIMENTO MOBILE 360px+
+   ========================================================================== */
+
+/* 1. Aurora sutil (#07 Aurora Background adaptado a Ameixa, Rosa e Champagne) */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: -15%;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(48% 36% at 20% 24%, rgba(215, 182, 124, 0.14) 0%, transparent 70%),
+    radial-gradient(52% 42% at 82% 28%, rgba(232, 185, 180, 0.12) 0%, transparent 72%),
+    radial-gradient(56% 44% at 54% 78%, rgba(91, 39, 66, 0.34) 0%, transparent 74%);
+  filter: blur(42px);
+  opacity: 0.9;
+  animation: heloisaAuroraDrift 18s ease-in-out infinite alternate;
+}
+@keyframes heloisaAuroraDrift {
+  0%   { transform: translate3d(-2%, -1%, 0) scale(1); }
+  50%  { transform: translate3d(2%, 1.5%, 0) scale(1.04); }
+  100% { transform: translate3d(-1%, 2%, 0) scale(1.02); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero::after { animation: none; }
+}
+
+/* 2. Arco dourado sob "lapidado" sempre desenhado por completo */
+.hero-title em .italic-arc path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0 !important;
+  stroke-width: 2.1;
+}
+
+/* 3. Header & Logo alinhamento optico perfeito (360px -> 1280px+) */
+.brand {
+  gap: 11px !important;
+  align-items: center !important;
+}
+.brand-text {
+  justify-content: center;
+  gap: 2px;
+}
+.brand-name {
+  line-height: 1.05 !important;
+}
+.brand-role {
+  line-height: 1.1 !important;
+  letter-spacing: 0.13em !important;
+}
+@media (max-width: 389px) {
+  .brand { gap: 9px !important; }
+  .brand-monogram { width: 44px !important; height: 44px !important; }
+  .brand-monogram img { width: 44px !important; height: 44px !important; }
+  .brand-name { font-size: 1.2rem !important; }
+  .brand-role { font-size: 0.64rem !important; }
+}
+
+/* 4. Botao Menu <-> X animado sem bolha generica */
+.menu-trigger-btn {
+  width: 42px !important;
+  height: 42px !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--gold-1) !important;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  -webkit-tap-highlight-color: transparent;
+}
+@media (min-width: 1024px) {
+  .menu-trigger-btn { display: none !important; }
+}
+.menu-morph-lines {
+  width: 24px;
+  height: 18px;
+  position: relative;
+  display: block;
+}
+.menu-morph-lines i {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1.8px;
+  border-radius: 2px;
+  background: var(--gold-1);
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease, top 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.menu-morph-lines i:first-child { top: 4px; }
+.menu-morph-lines i:last-child  { top: 12px; }
+.menu-trigger-btn[aria-expanded="true"] .menu-morph-lines i:first-child {
+  top: 8px;
+  transform: rotate(45deg);
+}
+.menu-trigger-btn[aria-expanded="true"] .menu-morph-lines i:last-child {
+  top: 8px;
+  transform: rotate(-45deg);
+}
+
+/* 5. Cabecalho do Bottom Sheet mobile com logo + X limpo sem bolha */
+.sheet-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 0 14px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid rgba(215, 182, 124, 0.2);
+}
+.sheet-brand-mini {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.sheet-brand-mini img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  display: block;
+}
+.sheet-brand-copy {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+.sheet-brand-copy strong {
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  font-weight: 400;
+  color: var(--pearl);
+}
+.sheet-brand-copy small {
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-1);
+  margin-top: 2px;
+}
+.sheet-close-btn {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  color: var(--gold-1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.24s ease, opacity 0.2s ease;
+}
+.sheet-close-btn:hover { opacity: 0.82; transform: rotate(90deg); }
+
+/* Ocultar qualquer dropdown duplicado no bottom sheet */
+.bottom-sheet .pm-mobile-dd { display: none !important; }
+
+/* 6. Barra inferior mobile (respiro impecavel em 360px e 390px sem tocar nas bordas) */
+.mobile-app-bar {
+  padding: 9px 10px calc(9px + var(--safe-bottom)) !important;
+  grid-template-columns: 1.16fr 1.24fr 1.06fr !important;
+  gap: 7px !important;
+}
+.mobile-bar-action {
+  height: 44px !important;
+  padding: 0 10px !important;
+  font-size: 0.77rem !important;
+  gap: 5px !important;
+}
+.mobile-bar-action svg {
+  width: 14px !important;
+  height: 14px !important;
+}
+@media (max-width: 375px) {
+  .mobile-bar-action {
+    font-size: 0.72rem !important;
+    padding: 0 7px !important;
+    gap: 4px !important;
+  }
+}
+
+/* 7. Mapa Google Maps real sempre visivel e responsivo */
+.map-arch-container {
+  min-height: 360px !important;
+  border-radius: 24px !important;
+}
+.map-arch-container iframe.map-iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  border: 0;
+  display: block;
+}

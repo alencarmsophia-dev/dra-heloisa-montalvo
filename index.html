@@ -78,6 +78,7 @@
     <link rel="stylesheet" href="assets/css/styles.css">
 <!-- PM-ENGINE-START -->
   <link rel="stylesheet" href="assets/css/premium-motion-v2.css" />
+  <link rel="stylesheet" href="assets/css/heloisa-v6-upgrade.css?v=6.0" />
   <!-- PM-ENGINE-END -->
 </head>
 <body>
@@ -159,7 +160,7 @@
                 </a>
 
                 <button type="button" class="menu-trigger-btn" id="open-sheet-btn" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-bottom-sheet">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
+                    <span class="menu-morph-lines" aria-hidden="true"><i></i><i></i></span>
                 </button>
             </div>
         </div>
@@ -171,6 +172,18 @@
     <aside class="bottom-sheet" id="mobile-bottom-sheet" role="dialog" aria-modal="true" aria-label="Menu de navegação móvel" aria-hidden="true">
         <div class="sheet-drag-handle-area" id="sheet-drag-handle" title="Arraste para baixo para fechar">
             <div class="sheet-pill"></div>
+        </div>
+        <div class="sheet-header-row">
+            <div class="sheet-brand-mini">
+                <img src="logo-heloisa-v2.png" alt="" width="38" height="38" />
+                <div class="sheet-brand-copy">
+                    <strong>Dra. Heloísa Montalvo</strong>
+                    <small>Imperatriz – MA</small>
+                </div>
+            </div>
+            <button type="button" class="sheet-close-btn" id="close-sheet-btn" aria-label="Fechar menu">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6L6 18"/></svg>
+            </button>
         </div>
         <nav class="sheet-nav" aria-label="Links do menu móvel">
             <a href="#sobre" class="sheet-link">Sobre a Dra. Heloísa <span>→</span></a>
@@ -1010,7 +1023,7 @@
                     <iframe
                         class="map-iframe"
                         title="Mapa de localização do consultório da Dra. Heloísa Montalvo na Av. Dorgival Pinheiro de Sousa, 920 — Centro, Imperatriz – MA"
-                        src="about:blank"
+                        src="https://www.google.com/maps?q=Av.+Dorgival+Pinheiro+de+Sousa,+920,+Centro,+Imperatriz+-+MA,+Brasil&output=embed"
                         data-map-src="https://www.google.com/maps?q=Av.+Dorgival+Pinheiro+de+Sousa,+920,+Centro,+Imperatriz+-+MA,+Brasil&output=embed"
                         loading="lazy"
                         referrerpolicy="no-referrer-when-downgrade">
@@ -1159,7 +1172,7 @@
     <!-- Script Principal com Defer (Seção 5.2) -->
     <script src="assets/js/main.js" defer></script>
 <!-- PM-ENGINE-START -->
-  <script>window.__PM_CONFIG__ = {"accent": "#B98F55", "accentRgb": "185, 143, 85", "bttLeft": true, "dropdown": {"navSelector": "nav.nav-desktop", "mobileSelector": ".sheet-nav", "label": "Tratamentos", "items": [{"label": "Procedimentos", "sub": "Estética & Saúde", "href": "#procedimentos"}, {"label": "Facetas & Estética", "sub": "Antes e Depois", "href": "#facetas"}, {"label": "Sobre a Dra.", "sub": "Formação", "href": "#sobre"}, {"label": "Agendar Consulta", "sub": "WhatsApp", "href": "#agendar"}]}};</script>
+  <script>window.__PM_CONFIG__ = {"accent": "#B98F55", "accentRgb": "185, 143, 85", "bttLeft": true}; document.addEventListener("DOMContentLoaded", function(){ var cb = document.getElementById("close-sheet-btn"), bd = document.getElementById("sheet-backdrop"); if(cb && bd){ cb.addEventListener("click", function(){ bd.click(); }); } });</script>
   <script src="assets/js/premium-motion-v2.js" defer></script>
   <!-- PM-ENGINE-END -->
 </body>
